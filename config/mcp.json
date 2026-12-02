@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "innodigym": {
+      "command": "node",
+      "args": ["/absolute/path/to/innodigym-mcp/dist/index.js"]
+    }
+  }
+}
